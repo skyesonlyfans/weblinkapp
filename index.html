@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Our App</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font for a sleek look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Subtle animation for the background blob */
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-50 min-h-screen flex flex-col relative overflow-hidden selection:bg-indigo-500/30">
+
+    <!-- Decorative Background Elements -->
+    <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-indigo-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-40 animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-cyan-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-40 animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[-20%] left-[20%] w-96 h-96 bg-purple-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-40 animate-blob"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow flex items-center justify-center px-4 py-12 z-10">
+        <div class="max-w-md w-full bg-white/5 backdrop-blur-2xl border border-white/10 p-8 sm:p-10 rounded-3xl shadow-2xl relative">
+            
+            <!-- App Icon Placeholder -->
+            <div class="w-24 h-24 mx-auto mb-8 bg-gradient-to-tr from-indigo-500 to-cyan-400 rounded-2xl shadow-lg shadow-indigo-500/30 flex items-center justify-center transform transition hover:scale-105 duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+            </div>
+
+            <!-- Header Text -->
+            <div class="text-center mb-10">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Get the App</h1>
+                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+                    Experience the next generation of connectivity. Download our official app for your device below.
+                </p>
+            </div>
+
+            <!-- Download Buttons -->
+            <div class="flex flex-col gap-4">
+                
+                <!-- Android / APK Button -->
+                <!-- Links directly to the APK file in the root directory -->
+                <a href="weblink.apk" class="group flex items-center justify-between w-full px-5 py-4 bg-emerald-500/10 hover:bg-emerald-500 border border-emerald-500/20 hover:border-emerald-400 rounded-xl transition-all duration-300">
+                    <div class="flex items-center gap-4">
+                        <div class="p-2 bg-emerald-500/20 group-hover:bg-white/20 rounded-lg transition-colors">
+                            <!-- Android Icon SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-emerald-400 group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993.0004.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993s-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592c.1158-.2015.0466-.4593-.1549-.5751-.2022-.1154-.4593-.0462-.5751.1557l-2.022 3.5011C15.5348 8.166 13.8291 7.669 12 7.669c-1.8291 0-3.5348.497-5.1268 1.2739L4.8512 5.4418c-.1154-.2019-.3725-.2711-.5747-.1557-.2015.1158-.2708.3736-.1553.5751L6.1185 9.3214C2.6103 11.2381.192 14.8697 0 19h24c-.192-4.1303-2.6103-7.7619-6.1185-9.6786"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <h3 class="font-semibold text-slate-100 group-hover:text-white transition-colors">Download for Android</h3>
+                            <p class="text-xs text-slate-400 group-hover:text-emerald-100 transition-colors">Direct APK Download</p>
+                        </div>
+                    </div>
+                    <!-- Download Arrow -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-emerald-500 group-hover:text-white transform group-hover:translate-y-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                </a>
+
+                <!-- iOS / Mobileconfig Button -->
+                <!-- Links directly to the mobileconfig file in the root directory -->
+                <a href="weblink.mobileconfig" class="group flex items-center justify-between w-full px-5 py-4 bg-blue-500/10 hover:bg-blue-500 border border-blue-500/20 hover:border-blue-400 rounded-xl transition-all duration-300">
+                    <div class="flex items-center gap-4">
+                        <div class="p-2 bg-blue-500/20 group-hover:bg-white/20 rounded-lg transition-colors">
+                            <!-- Apple Icon SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-blue-400 group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.04C10.5 2.04 10.5 1.5 10.5 1.5c-3 0-4.5 1.5-4.5 3 0 3 4.5 3 4.5 3s0 .54 1.5.54c3 0 4.5-1.5 4.5-3 0-3-4.5-3-4.5-3zm4.5 9c0 3-4.5 3-4.5 3s0-.54-1.5-.54c-3 0-4.5 1.5-4.5 3 0 3 4.5 3 4.5 3s0 .54 1.5.54c3 0 4.5-1.5 4.5-3 0-3-4.5-3-4.5-3z" fill="none"/>
+                                <path d="M16.535 11.233c-.022-2.611 2.133-3.868 2.23-3.923-1.21-1.77-3.096-2.01-3.766-2.046-1.584-.16-3.093.933-3.902.933-.81 0-2.062-.907-3.376-.882-1.7.025-3.268.99-4.144 2.518-1.777 3.08-.455 7.643 1.282 10.153.844 1.218 1.841 2.584 3.149 2.535 1.258-.05 1.742-.813 3.26-.813 1.518 0 1.96.813 3.284.788 1.35-.024 2.213-1.243 3.053-2.463 1.054-1.54 1.488-3.03 1.509-3.107-.034-.014-2.898-1.11-2.92-4.54zm-2.645-7.397c.683-.827 1.144-1.977 1.018-3.123-1.002.04-2.193.667-2.906 1.48-.567.644-1.121 1.815-.972 2.946 1.118.087 2.174-.474 2.86-1.303z"/>
+                            </svg>
+                        </div>
+                        <div class="text-left">
+                            <h3 class="font-semibold text-slate-100 group-hover:text-white transition-colors">Download for iOS</h3>
+                            <p class="text-xs text-slate-400 group-hover:text-blue-100 transition-colors">Install Configuration Profile</p>
+                        </div>
+                    </div>
+                    <!-- Download Arrow -->
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-blue-500 group-hover:text-white transform group-hover:translate-y-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                </a>
+                
+            </div>
+            
+            <!-- Safe/Secure Indicator -->
+            <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-center gap-2 text-slate-400 text-xs sm:text-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-emerald-400" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Downloads are secured and verified
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="z-10 py-6 text-center text-slate-500 text-sm">
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> Your App Name. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
